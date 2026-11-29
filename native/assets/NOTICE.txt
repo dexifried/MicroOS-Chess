@@ -1,0 +1,1 @@
+Cburnett chess pieces by Colin M. L. Burnett. Source: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett ; Lichess COPYING.md lists GPLv2+. Unmodified SVGs included here; rasterized to 50x50 RGBA.
